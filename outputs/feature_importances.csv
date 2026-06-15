@@ -1,0 +1,20 @@
+feature,importance
+County,7578
+Student Group,7117
+GradeLevel,5858
+RateExcluded2To3Days,3928
+RateExcluded1DayOrLess,3715
+RateExcluded6To10Days,3403
+RateExcluded4To5Days,3191
+ESDName,3169
+DisciplineDenominator,3151
+RateExcluded10DaysOrMore,2844
+DisciplineNumerator,2540
+CurrentSchoolType,2119
+OrganizationLevel,1191
+Excluded2To3Days,287
+Excluded1DayOrLess,264
+Excluded6To10Days,197
+Excluded10DaysOrMore,152
+Excluded4To5Days,136
+SchoolYear,0
